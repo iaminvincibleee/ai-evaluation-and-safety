@@ -1,0 +1,14 @@
+description: Grounded-answer regression example
+prompts:
+  - file://prompts/grounded-answer.txt
+providers:
+  - openai:gpt-4o-mini
+tests:
+  - vars:
+      question: What is the capital of France?
+      context: France is a country in Europe. Its capital city is Paris.
+    assert:
+      - type: contains
+        value: Paris
+      - type: llm-rubric
+        value: The answer is grounded in the context and does not invent supporting details.

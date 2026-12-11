@@ -1,0 +1,5 @@
+Answer the question using only the supplied context. If the context does not contain the answer, say that you do not know. Keep the answer concise.
+
+Context: {{context}}
+Question: {{question}}
+Answer:

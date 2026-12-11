@@ -1,0 +1,2 @@
+language: en
+entities: [PERSON, EMAIL_ADDRESS, PHONE_NUMBER]
